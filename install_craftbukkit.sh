@@ -20,9 +20,10 @@ REQUIRED_PROGRAMS=("awk" "mvn" "grep" "wget" "xmllint") # libxml2-utils
 # 5) Append the version to JAVA_VERS
 JAVA_DOWNLOAD_LINKS=("https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u422-b05/OpenJDK8U-jdk_x64_linux_hotspot_8u422b05.tar.gz"
  "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.12%2B7/OpenJDK17U-jdk_x64_linux_hotspot_17.0.12_7.tar.gz"
-  "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.4%2B7/OpenJDK21U-jdk_x64_linux_hotspot_21.0.4_7.tar.gz")
-JAVA_DIRS=("./jdk8u422-b05" "./jdk-17.0.12+7" "./jdk-21.0.4+7")
-JAVA_VERS=("8" "17" "21")
+  "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.4%2B7/OpenJDK21U-jdk_x64_linux_hotspot_21.0.4_7.tar.gz"
+  "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jdk_x64_linux_hotspot_25.0.5.1_2.tar.gz")
+JAVA_DIRS=("./jdk8u422-b05" "./jdk-17.0.12+7" "./jdk-21.0.4+7", "./jdk-25.0.5.1+2")
+JAVA_VERS=("8" "17" "21", "25")
 
 # STATE
 CRAFTBUKKIT_VERSIONS=()
